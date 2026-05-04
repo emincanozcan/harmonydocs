@@ -1,0 +1,11 @@
+# What are the differences between javaScriptProxy and registerJavaScriptProxy? How many objects can be registered?
+
+In terms of features, both **javaScriptProxy** and **javaScriptProxy** can inject a **JavaScript** object into a window object and call the method of the object in the window object.
+
+In terms of APIs, **javaScriptProxy** is a method of the **Web** component, and **registerJavaScriptProxy** is a method of the **WebviewController**.
+
+In terms of registered objects, the former can register only one object, and the latter can register multiple objects.
+
+In terms of the lifecycle, **javaScriptProxy** is called during **Web** component initialization, and **registerJavaScriptProxy** is called after **Web** component initialization.
+
+For details, see [javaScriptProxy](https://developer.huawei.com/consumer/en/doc/harmonyos-references/arkts-basic-components-web-attributes#javascriptproxy) and [registerJavaScriptProxy](https://developer.huawei.com/consumer/en/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#registerjavascriptproxy).

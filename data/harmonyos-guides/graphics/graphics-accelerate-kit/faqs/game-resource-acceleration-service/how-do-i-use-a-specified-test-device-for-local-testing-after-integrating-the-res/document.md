@@ -1,0 +1,3 @@
+# How Do I Use a Specified Test Device for Local Testing After Integrating the Resource Package Background Download Functions?
+
+Before releasing a resource package download task in AppGallery Connect, you can specify a test device for local testing. For details, please refer to [Testing the Download Functions](../../../game-resource-acceleration-service/resource-package-background-download/releasing-a-resource-package-download-task/document.md#en-us_topic_0000002179265860_en-us_topic_0000002177341213_section6757103624010). After confirming that the download functions on the test device meet your expectation, you can proceed to officially release a resource package download task.

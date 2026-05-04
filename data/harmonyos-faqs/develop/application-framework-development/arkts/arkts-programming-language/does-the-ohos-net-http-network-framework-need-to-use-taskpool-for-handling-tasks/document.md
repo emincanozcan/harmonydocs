@@ -1,0 +1,3 @@
+# Does the @ohos.net.http network framework need to use TaskPool for handling tasks?
+
+The decision depends on the service scenario and implementation requirements. If the number of network requests is small or the subsequent network data processing is not excessively time-consuming, leveraging TaskPool is unnecessary, as it would introduce overhead from thread management and data transfer. However, if there are a large number of network requests and it takes a long time to process the data obtained, leveraging TaskPool can help manage these tasks more efficiently and reduce the workload on the UI main thread.

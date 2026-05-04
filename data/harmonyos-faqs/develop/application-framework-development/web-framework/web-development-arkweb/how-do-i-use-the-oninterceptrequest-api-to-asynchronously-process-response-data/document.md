@@ -1,0 +1,3 @@
+# How do I use the onInterceptRequest API to asynchronously process response data?
+
+You can use [setResponseIsReady](https://developer.huawei.com/consumer/en/doc/harmonyos-references/arkts-basic-components-web-webresourceresponse#setresponseisready9) to set whether the resource response data is ready. For example, after data is asynchronously obtained, you need to call **setResponseIsReady(true)** to notify the system that the response data is ready. For details, see [onInterceptRequest](https://developer.huawei.com/consumer/en/doc/harmonyos-references/arkts-basic-components-web-events#oninterceptrequest9).
